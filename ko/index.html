@@ -15,7 +15,7 @@
 <div class="keycap">esc</div><div class="return">↙ &nbsp; 맥으로 돌아오기</div></div></div>
 <section id="features"><span id="mac"></span><span id="pc"></span><div class="wrap"><div class="eyebrow">01 &nbsp; / &nbsp; 사용 예시</div><h2>키보드는 어디에 연결돼 있나요?</h2>
 <p class="lead">내 키보드가 있는 쪽을 먼저 고르세요. 실제 기기에 연결하지 않고 입력을 보냈다가 돌아오는 과정을 연습할 수 있습니다.</p>
-<div class="choices" hidden><button aria-pressed="true" aria-controls="practice from-mac">Mac → Windows</button><button aria-pressed="false" aria-controls="practice from-pc">Windows → Mac</button></div><p class="preview">맥과 Windows용 Dipdesk 미리보기입니다. 현재 Microsoft Store에서 받는 버전과 화면이 다를 수 있습니다.</p>
+<div class="choices" hidden><button aria-pressed="true" aria-controls="practice from-mac">Mac → Windows</button><button aria-pressed="false" aria-controls="practice from-pc">Windows → Mac</button></div><p class="preview">개발 버전으로 만든 미리보기입니다. Windows용 Dipdesk는 Microsoft Store에 공개돼 있고, 맥용 앱은 아직 받을 수 없습니다.</p>
 <div id="practice" hidden>
 <div class="bar"><b>미니 연습 · 회의 시간 바꾸기</b><span class="progress"></span></div>
 <div class="screens"><div class="screen" data-device="mac"><div class="bar"><strong>Mac</strong><span class="role"></span></div><div class="origin"></div><div class="target"><span></span><b></b></div></div><div class="screen" data-device="pc"><div class="bar"><strong>Desk PC</strong><span class="role"></span></div><div class="origin"></div><div class="target"><span></span><b></b></div></div></div>
@@ -37,15 +37,16 @@
 <p class="lead">체험이 끝나면 이용권이 있어야 양방향 입력을 계속 쓸 수 있습니다. 맥에서 월간·연간 구독 또는 평생 이용권 중 하나를 고릅니다. 윈도우 앱은 별도 판매하지 않습니다. 가격은 출시 후 맥 앱 안의 App Store에서 확인하세요.</p></div></section>
 <section id="faq"><div class="wrap"><h2>설치 전 자주 묻는 질문</h2><details><summary>회사 PC에 프로그램을 설치할 수 없어요.</summary><p>두 컴퓨터 모두 앱 설치가 필요합니다. 사내 정책으로 설치나 기기 간 통신이 막혀 있다면 먼저 관리자에게 확인하세요.</p></details><details><summary>맥에서 보낼 때도 손쉬운 사용 권한이 필요한가요?</summary><p>맥 스토어용 앱은 입력판에서 보낼 때 이 권한을 요구하지 않습니다. 맥으로 받을 때는 직접 수신을 켜야 하고 macOS가 권한을 요청할 수 있습니다.</p></details><details><summary>입력 내용이 밖으로 나가나요?</summary><p>아니요. 키보드·마우스·클립보드 내용은 짝지은 두 컴퓨터 사이에서만 암호화되어 오갑니다. 서버도, 계정도, 분석 도구도 없습니다.</p></details>
 <details><summary>윈도우 잠금 화면이나 관리자 승인 창에서도 되나요?</summary><p>아니요. Windows 보안 정책상 로그인한 뒤의 화면에서만 입력을 넣을 수 있습니다. 잠금 화면과 관리자 승인 창은 PC의 키보드로 눌러 주세요.</p></details>
-<details><summary>서로 찾지 못해요.</summary><p>두 컴퓨터에서 Dipdesk를 열고 같은 네트워크에 연결했는지 확인하세요. 맥의 로컬 네트워크 권한과 윈도우의 개인 네트워크 설정을 확인하세요. 회사나 게스트 와이파이에서는 기기끼리 통신이 막힐 수 있습니다.</p></details>
+<details><summary>서로 찾지 못해요.</summary><p>두 컴퓨터에서 Dipdesk를 열고 같은 네트워크에 연결했는지 확인하세요. 맥의 로컬 네트워크 권한과 윈도우의 개인 네트워크 설정을 확인하세요. 회사나 게스트 와이파이에서는 기기끼리 통신이 막힐 수 있습니다. 방화벽을 직접 관리한다면 TCP 24810과 UDP 24811 포트를 허용하세요.</p></details>
+<details><summary>구독은 어떻게 해지하나요?</summary><p>Apple 계정의 구독 설정에서 현재 기간이 끝나기 24시간 전까지 해지하세요. 앱을 지워도 구독은 해지되지 않습니다. 맥을 바꿨다면 같은 Apple 계정으로 로그인하고 앱에서 ‘구매 복원’을 누르세요.</p></details>
 <details><summary>환불은 어떻게 하나요?</summary><p>App Store 구매의 환불은 Apple이 처리합니다. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 요청하세요.</p></details>
 <details><summary>Windows 앱을 지우려면?</summary><p>시작 메뉴에서 Dipdesk를 찾아 마우스 오른쪽 버튼을 누르고 제거를 선택하세요.</p></details></div></section>
-<section id="support"><div class="wrap"><h2>지원</h2><p class="lead">문제가 있거나 제안이 있으면 GitHub 이슈로 알려 주세요. 맥·윈도우 버전과 어떤 상황인지 적어 주시면 빨리 볼 수 있습니다.</p>
+<section id="support"><div class="wrap"><h2>지원</h2><p class="lead">문제가 있거나 제안이 있으면 GitHub 이슈로 알려 주세요. 맥·윈도우 버전과 어떤 상황인지 적어 주세요. 이슈는 누구나 볼 수 있으니 개인정보나 여섯 자리 코드는 올리지 마세요.</p>
 <a class="btn ghost" href="https://github.com/junebeomseo-beep/seamdesk/issues">GitHub 이슈 열기</a>
 <p class="note">새 버전 소식을 받으려면 GitHub <a href="https://github.com/junebeomseo-beep/seamdesk">Dipdesk 저장소</a>에서 Watch → Custom → Releases를 고르세요. 기사나 리뷰를 쓰신다면 <a href="../press/index.html">보도 자료</a>를 참고해 주세요.</p></div></section>
-<section id="privacy" class="legal"><div class="wrap"><h2>개인정보 처리방침</h2><p>시행일: 2026-11-27</p>
+<section id="privacy" class="legal"><div class="wrap"><h2>개인정보 처리방침</h2><p>시행일: 2026-12-28</p>
 <p>Dipdesk(맥 앱과 Windows 앱)는 개인정보를 수집하지 않습니다.</p><ul>
-<li>키보드·마우스·클립보드 데이터는 사용자가 짝지은 두 컴퓨터 사이에서만 암호화되어 전송되며, 개발자나 제3자의 서버로 보내지 않습니다.</li>
+<li>키보드·마우스·클립보드 데이터는 사용자가 짝지은 두 컴퓨터 사이에서만 암호화되어 전송되며, 개발자나 제3자의 서버로 보내지 않습니다. 컴퓨터를 전환할 때 클립보드에 있던 내용도 상대 컴퓨터로 전달될 수 있습니다.</li>
 <li>설정과 짝짓기 키는 각 컴퓨터 안에만 저장됩니다.</li>
 <li>분석 도구, 광고 식별자, 추적 기술을 쓰지 않으며 계정도 없습니다.</li>
 <li>구매와 구독은 Apple App Store가 처리하며, 결제 정보는 개발자에게 전달되지 않습니다(Apple 개인정보 처리방침 적용).</li>
